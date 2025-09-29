@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mera Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <!-- Logo -->
+    <img src="https://i.ibb.co/4ZLcCczK/file-00000000e70061f5ae504ff2ca23de6f.png" alt="Mera Logo" class="logo">
+    <h1>Welcome to My Website</h1>
+  </header>
+
+  <main>
+    <p>Yeh mera custom website hai jo GitHub aur Netlify pe host hoga 🚀</p>
+    <button onclick="showMessage()">Click Me</button>
+  </main>
+
+  <footer>
+    <p>© 2025 Mera Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
